@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Design tokens Honicel Indonesia (Tailwind CSS v4 @theme)
+   ============================================================ */
+@theme {
+  --color-slate-navy: #2b394a;
+  --color-slate-dark: #1c2632;
+  --color-electric-blue: #1677ff;
+  --color-electric-hover: #0958d9;
+  --color-ice-surface: #f8fafc;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Offset anchor jump agar tidak tertutup sticky header */
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--color-slate-navy);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-electric-blue);
+    color: #ffffff;
+  }
+
+  /* Aksesibilitas: indikator fokus yang terlihat untuk keyboard user */
+  :focus-visible {
+    outline: 2px solid var(--color-electric-blue);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

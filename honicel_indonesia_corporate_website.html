@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT. Honicel Indonesia — First in Paper Honeycomb Technology</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slateNavy: '#2B394A',
+            slateDark: '#1C2632',
+            electricBlue: '#1677FF',
+            electricHover: '#0958D9',
+            iceSurface: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-slateNavy bg-white antialiased selection:bg-electricBlue selection:text-white">
+
+  <!-- ==================== TOP BAR (CONTACT & INSTAGRAM) ==================== -->
+  <div class="bg-slateDark text-slate-300 text-xs py-2.5 px-5 sm:px-8 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="https://wa.me/6285259398309" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-white transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-electricBlue"></i>
+          <span>0852 5939 8309</span>
+        </a>
+        <a href="mailto:info@honicelindonesia.co.id" class="hidden sm:flex items-center gap-1.5 hover:text-white transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-electricBlue"></i>
+          <span>info@honicelindonesia.co.id</span>
+        </a>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden md:inline text-slate-400">Dutch Technology • Since 1956</span>
+        <a href="https://instagram.com/honicel.indonesia" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 text-white hover:text-electricBlue transition-colors font-medium">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-electricBlue"></i>
+          <span>@honicel.indonesia</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo Honicel Re-Concept -->
+      <a href="#" class="flex items-center focus:outline-none" aria-label="honicel">
+        <svg class="h-8 sm:h-9 w-auto" viewBox="0 0 330 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 12H23.5V34.5C26.5 30.2 31.8 27.8 38.2 27.8C48.8 27.8 55.5 34.8 55.5 46.5V72H42V48.5C42 42.2 38.5 38.8 33.2 38.8C27.5 38.8 23.5 42.5 23.5 49V72H10V12Z" fill="#2B394A"/>
+          <polygon points="90,23 114,37 114,65 90,79 66,65 66,37" fill="#1677FF"/>
+          <path d="M126 29H139V34.8C142.2 30.3 147.6 27.8 154.2 27.8C164.8 27.8 171.5 34.8 171.5 46.5V72H158V48.5C158 42.2 154.5 38.8 149.2 38.8C143.5 38.8 139.5 42.5 139.5 49V72H126V29Z" fill="#2B394A"/>
+          <rect x="184" y="29" width="13.5" height="43" fill="#2B394A"/>
+          <circle cx="190.75" cy="15.5" r="7.5" fill="#1677FF"/>
+          <path d="M232.5 73.2C218.5 73.2 208.5 63.5 208.5 50.5C208.5 37.5 218.5 27.8 232.5 27.8C243.5 27.8 251.5 33.4 254.2 42.2H240.5C238.8 39.4 236 38 232.5 38C225.8 38 221.8 43 221.8 50.5C221.8 58 225.8 63 232.5 63C236.2 63 239 61.5 240.8 58.6H254.5C251.6 67.5 243.5 73.2 232.5 73.2Z" fill="#2B394A"/>
+          <path d="M283.5 73.2C269.2 73.2 259.8 63.8 259.8 50.5C259.8 37.2 269.2 27.8 283.2 27.8C297.2 27.8 306 37.2 306 50.2C306 51.6 305.9 53 305.7 54.2H273C274 60 278 63.2 283.8 63.2C288.2 63.2 291.2 61.4 292.6 58.6H305.5C303.2 67.6 294.8 73.2 283.5 73.2ZM273.2 45.8H292.8C292 40.5 288.2 37.5 283.2 37.5C278 37.5 274.2 40.5 273.2 45.8Z" fill="#2B394A"/>
+          <rect x="315" y="12" width="13.5" height="60" fill="#2B394A"/>
+        </svg>
+      </a>
+
+      <!-- Navigation Links (Following honicel.in structure) -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-slateNavy transition-colors">About</a>
+        <a href="#products" class="hover:text-slateNavy transition-colors">Products</a>
+        <a href="#sustainability" class="hover:text-slateNavy transition-colors">Sustainability</a>
+        <a href="#industries" class="hover:text-slateNavy transition-colors">Applications</a>
+        <a href="#contact" class="hover:text-slateNavy transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="px-5 py-2.5 rounded-full bg-electricBlue hover:bg-electricHover text-white text-sm font-semibold transition-all">
+          Get a Quote
+        </a>
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl border border-slate-200 text-slateNavy" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-5 py-4 space-y-3 text-sm font-medium text-slate-600">
+      <a href="#about" class="block py-1.5 hover:text-electricBlue">About</a>
+      <a href="#products" class="block py-1.5 hover:text-electricBlue">Products & Solutions</a>
+      <a href="#sustainability" class="block py-1.5 hover:text-electricBlue">Sustainability</a>
+      <a href="#industries" class="block py-1.5 hover:text-electricBlue">Industries We Serve</a>
+      <a href="#contact" class="block py-1.5 hover:text-electricBlue">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="py-16 sm:py-28 px-5 sm:px-8 bg-gradient-to-b from-iceSurface to-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Left Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-electricBlue text-xs font-bold uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-electricBlue"></span>
+          First in Paper Honeycomb Technology
+        </div>
+        
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slateNavy leading-[1.1]">
+          Global Expertise,<br/>
+          <span class="text-electricBlue">Local Strength.</span>
+        </h1>
+        
+        <p class="text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed">
+          Delivering eco-friendly, high-strength paper honeycomb solutions since 1956. Decades of Dutch engineering & Indonesian manufacturing excellence built around your needs.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#products" class="px-7 py-3.5 rounded-full bg-slateNavy hover:bg-slateDark text-white font-semibold text-sm transition-all shadow-sm">
+            Explore Our Products
+          </a>
+          <a href="#sustainability" class="px-7 py-3.5 rounded-full border border-slate-300 hover:border-slateNavy text-slateNavy font-semibold text-sm transition-all">
+            Our Sustainable Promise
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Geometric Visual -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-sm aspect-square rounded-3xl bg-white border border-slate-200/80 shadow-sm flex items-center justify-center p-8">
+          <svg class="w-full h-full" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="120,24 156,45 156,87 120,108 84,87 84,45" stroke="#CBD5E1" stroke-width="2.5" fill="#F8FAFC"/>
+            <polygon points="156,87 192,108 192,150 156,171 120,150 120,108" stroke="#CBD5E1" stroke-width="2.5" fill="#F8FAFC"/>
+            <polygon points="84,87 120,108 120,150 84,171 48,150 48,108" stroke="#CBD5E1" stroke-width="2.5" fill="#F8FAFC"/>
+            <polygon points="120,150 156,171 156,213 120,234 84,213 84,171" stroke="#CBD5E1" stroke-width="2.5" fill="#F8FAFC"/>
+            <!-- Brand Core Hexagon -->
+            <polygon points="120,78 156,99 156,141 120,162 84,141 84,99" fill="#1677FF"/>
+            <!-- Precision Dot -->
+            <circle cx="182" cy="54" r="10" fill="#2B394A"/>
+          </svg>
+          <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur border border-slate-200/80 rounded-2xl px-4 py-3 flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Heritage</div>
+              <div class="text-sm font-bold text-slateNavy">Dutch Technology</div>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-electricBlue text-xs font-bold">FSC® Available</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT HONICEL INDONESIA ==================== -->
+  <section id="about" class="py-20 px-5 sm:px-8 border-t border-slate-100">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-electricBlue">About Us</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slateNavy leading-tight">
+          Smart Packaging. Smarter Future.
+        </h2>
+        <p class="text-slate-600 text-base leading-relaxed">
+          <strong>PT. Honicel Indonesia</strong> is a trusted name in paper honeycomb technology, committed to offering eco-friendly, lightweight, and high-strength core materials.
+        </p>
+        <p class="text-slate-500 text-sm sm:text-base leading-relaxed">
+          As part of the global Honicel network originating from The Netherlands, we bring international innovation and circular economy standards to the Indonesian manufacturing, furniture, construction, and logistics industries.
+        </p>
+      </div>
+
+      <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-6">
+        <div class="p-6 rounded-3xl bg-iceSurface border border-slate-200/70">
+          <div class="font-display text-3xl sm:text-4xl font-extrabold text-electricBlue">1956</div>
+          <div class="text-sm font-semibold text-slateNavy mt-2">Global Pioneer</div>
+          <p class="text-xs text-slate-500 mt-1">Decades of proven European honeycomb engineering.</p>
+        </div>
+        <div class="p-6 rounded-3xl bg-iceSurface border border-slate-200/70">
+          <div class="font-display text-3xl sm:text-4xl font-extrabold text-slateNavy">100%</div>
+          <div class="text-sm font-semibold text-slateNavy mt-2">Recyclable Kraft</div>
+          <p class="text-xs text-slate-500 mt-1">Biodegradable replacement for EPS foam & plastic.</p>
+        </div>
+        <div class="p-6 rounded-3xl bg-iceSurface border border-slate-200/70">
+          <div class="font-display text-3xl sm:text-4xl font-extrabold text-slateNavy">85%</div>
+          <div class="text-sm font-semibold text-slateNavy mt-2">Weight Reduction</div>
+          <p class="text-xs text-slate-500 mt-1">Significantly lighter than solid wood or MDF boards.</p>
+        </div>
+        <div class="p-6 rounded-3xl bg-iceSurface border border-slate-200/70">
+          <div class="font-display text-3xl sm:text-4xl font-extrabold text-electricBlue">R&D</div>
+          <div class="text-sm font-semibold text-slateNavy mt-2">Custom Engineered</div>
+          <p class="text-xs text-slate-500 mt-1">Tailored cell sizes, thicknesses, and die-cut designs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCTS & SOLUTIONS (5 CORE PRODUCTS FROM HONICEL.IN) ==================== -->
+  <section id="products" class="py-24 px-5 sm:px-8 bg-iceSurface border-y border-slate-200/60">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-electricBlue">Products & Solutions</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slateNavy mt-2">
+          Engineered for strength and sustainability.
+        </h2>
+        <p class="text-slate-500 text-sm sm:text-base mt-3">
+          From structural sandwich panel cores to heavy-duty export pallets and edge protection.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Product 1: Paper Honeycomb Core -->
+        <div class="group p-7 rounded-3xl bg-white border border-slate-200/80 hover:border-electricBlue transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-electricBlue flex items-center justify-center mb-6 group-hover:bg-electricBlue group-hover:text-white transition-colors">
+              <i data-lucide="hexagon" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slateNavy">Paper Honeycomb Core</h3>
+            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+              Lightweight yet rigid hexagonal inner cores widely used in flush doors, furniture panels, office partitions, and acoustic walls.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-electricBlue">
+            <span>Expanded & Unexpanded</span>
+            <a href="#contact" class="inline-flex items-center gap-1 hover:underline">Inquire <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 2: Honeycomb Packaging Solutions -->
+        <div class="group p-7 rounded-3xl bg-white border border-slate-200/80 hover:border-electricBlue transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-electricBlue flex items-center justify-center mb-6 group-hover:bg-electricBlue group-hover:text-white transition-colors">
+              <i data-lucide="box" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slateNavy">Honeycomb Packaging Solutions</h3>
+            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+              High-cushioning honeycomb boards, pads, and separators engineered as a 100% recyclable alternative to EPS, thermocol, and plastic foam.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-electricBlue">
+            <span>Shock & Load Protection</span>
+            <a href="#contact" class="inline-flex items-center gap-1 hover:underline">Inquire <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 3: Custom Die-Cut Honeycomb -->
+        <div class="group p-7 rounded-3xl bg-white border border-slate-200/80 hover:border-electricBlue transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-electricBlue flex items-center justify-center mb-6 group-hover:bg-electricBlue group-hover:text-white transition-colors">
+              <i data-lucide="scissors" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slateNavy">Custom Die-Cut Honeycomb</h3>
+            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+              Precision die-cut inserts and cradles tailored to fit delicate automotive parts, home appliances, glass, and electronics securely.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-electricBlue">
+            <span>Bespoke Shapes & Sizes</span>
+            <a href="#contact" class="inline-flex items-center gap-1 hover:underline">Inquire <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 4: Honeycomb Pallets -->
+        <div class="group p-7 rounded-3xl bg-white border border-slate-200/80 hover:border-electricBlue transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slateNavy flex items-center justify-center mb-6 group-hover:bg-slateNavy group-hover:text-white transition-colors">
+              <i data-lucide="layers" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slateNavy">Honeycomb Pallets</h3>
+            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+              Lightweight, fumigation-free 2-way and 4-way paper pallets that replace traditional wooden pallets for air and sea export shipments.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-electricBlue">
+            <span>ISPM-15 Exempt</span>
+            <a href="#contact" class="inline-flex items-center gap-1 hover:underline">Inquire <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 5: Angle Boards / Edge Protectors -->
+        <div class="group p-7 rounded-3xl bg-white border border-slate-200/80 hover:border-electricBlue transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slateNavy flex items-center justify-center mb-6 group-hover:bg-slateNavy group-hover:text-white transition-colors">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slateNavy">Angle Boards / Edge Protectors</h3>
+            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+              Protective L-shaped, U-profile, and flat kraft paperboard components used to reinforce palletized loads and prevent corner damage.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-electricBlue">
+            <span>L, U & Flat Profiles</span>
+            <a href="#contact" class="inline-flex items-center gap-1 hover:underline">Inquire <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Technology & R&D Card -->
+        <div class="p-7 rounded-3xl bg-slateDark text-white flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-electricBlue/20 text-electricBlue flex items-center justify-center mb-6">
+              <i data-lucide="cpu" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold">Technology & Custom R&D</h3>
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Our advanced European machinery and in-house R&D allow us to engineer custom specifications tailored to your exact load and dimension requirements.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800">
+            <a href="#contact" class="inline-flex items-center gap-2 text-xs font-semibold text-electricBlue hover:text-white transition-colors">
+              Consult with Our Engineers <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SUSTAINABILITY & GREEN BENEFITS ==================== -->
+  <section id="sustainability" class="py-24 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      
+      <!-- Left Statement -->
+      <div class="lg:col-span-5 space-y-5">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-electricBlue">Sustainability</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slateNavy leading-tight">
+          Eco-Friendly by Design.
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Our products are crafted from recycled kraft paper, making them 100% recyclable and biodegradable. Honicel Indonesia promotes a circular economy by replacing plastic, foam, and EPS-Thermocol with sustainable paper-based alternatives.
+        </p>
+        <div class="p-5 rounded-2xl bg-blue-50/70 border border-blue-100 flex items-center gap-3.5">
+          <i data-lucide="leaf" class="w-6 h-6 text-electricBlue shrink-0"></i>
+          <div class="text-xs text-slateNavy font-medium">
+            <strong>FSC®-certified</strong> raw materials available upon request to support your company's ESG targets.
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: 6 Green Benefits & Properties from honicel.in -->
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-electricBlue text-white flex items-center justify-center shrink-0 text-xs font-bold">01</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">Considerable Rigidity in Shear</h4>
+            <p class="text-xs text-slate-500 mt-1">Maintains structural stability and flatness under horizontal stress.</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-electricBlue text-white flex items-center justify-center shrink-0 text-xs font-bold">02</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">High Compression Strength</h4>
+            <p class="text-xs text-slate-500 mt-1">Vertical hexagonal walls handle heavy stacking loads efficiently.</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-electricBlue text-white flex items-center justify-center shrink-0 text-xs font-bold">03</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">Constant Compression Force</h4>
+            <p class="text-xs text-slate-500 mt-1">Uniform shock absorption and consistent performance across every cell.</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-slateNavy text-white flex items-center justify-center shrink-0 text-xs font-bold">04</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">Ultra Light Weight</h4>
+            <p class="text-xs text-slate-500 mt-1">Reduces handling fatigue, fuel consumption, and transport emissions.</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-slateNavy text-white flex items-center justify-center shrink-0 text-xs font-bold">05</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">Minimization of Material Used</h4>
+            <p class="text-xs text-slate-500 mt-1">95% air and 5% paper—maximum strength with minimal raw resources.</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-iceSurface border border-slate-200/70 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-slateNavy text-white flex items-center justify-center shrink-0 text-xs font-bold">06</div>
+          <div>
+            <h4 class="font-display font-bold text-slateNavy text-sm">Organic Hexagonal Structure</h4>
+            <p class="text-xs text-slate-500 mt-1">Inspired by nature's most efficient geometry for balanced strength.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== INDUSTRIES WE SERVE ==================== -->
+  <section id="industries" class="py-20 px-5 sm:px-8 bg-slateDark text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electricBlue">Applications</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Industries We Serve</h2>
+        </div>
+        <p class="text-slate-400 text-sm max-w-md">
+          Trusted by Fortune 300 enterprises, local manufacturers, and export-oriented companies across sectors.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div class="p-6 rounded-2xl bg-slateNavy/80 border border-slate-700/70 text-center space-y-3">
+          <i data-lucide="door-open" class="w-7 h-7 text-electricBlue mx-auto"></i>
+          <div class="font-display font-bold text-sm">Doors & Construction</div>
+        </div>
+        <div class="p-6 rounded-2xl bg-slateNavy/80 border border-slate-700/70 text-center space-y-3">
+          <i data-lucide="armchair" class="w-7 h-7 text-electricBlue mx-auto"></i>
+          <div class="font-display font-bold text-sm">Furniture & Interior</div>
+        </div>
+        <div class="p-6 rounded-2xl bg-slateNavy/80 border border-slate-700/70 text-center space-y-3">
+          <i data-lucide="truck" class="w-7 h-7 text-electricBlue mx-auto"></i>
+          <div class="font-display font-bold text-sm">Packaging & Logistics</div>
+        </div>
+        <div class="p-6 rounded-2xl bg-slateNavy/80 border border-slate-700/70 text-center space-y-3">
+          <i data-lucide="refrigerator" class="w-7 h-7 text-electricBlue mx-auto"></i>
+          <div class="font-display font-bold text-sm">White Goods & Electronics</div>
+        </div>
+        <div class="p-6 rounded-2xl bg-slateNavy/80 border border-slate-700/70 text-center space-y-3 col-span-2 sm:col-span-1">
+          <i data-lucide="car" class="w-7 h-7 text-electricBlue mx-auto"></i>
+          <div class="font-display font-bold text-sm">Automotive & Glass</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION (PLACEHOLDER ADDRESS, PHONE & INSTAGRAM) ==================== -->
+  <section id="contact" class="py-24 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+      
+      <!-- Left: Indonesia Office Details (Placeholder) -->
+      <div class="lg:col-span-5 space-y-8">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electricBlue">Contact Us</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-slateNavy mt-2">
+            Let’s build lighter & greener solutions.
+          </h2>
+          <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+            Reach out to our team for product samples, technical datasheets, or custom packaging quotations.
+          </p>
+        </div>
+
+        <div class="space-y-5">
+          <!-- Address -->
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-electricBlue flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="font-display font-bold text-sm text-slateNavy">Factory & Office</div>
+              <p class="text-sm text-slate-500 mt-1 leading-relaxed">
+                Jalan Raya Panjunan No. 4, Babatan,<br/>
+                Sukodono, Sidoarjo,<br/>
+                Jawa Timur 61258 — Indonesia
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone & WhatsApp -->
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-electricBlue flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="phone" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="font-display font-bold text-sm text-slateNavy">Phone & WhatsApp</div>
+              <p class="text-sm text-slate-500 mt-1">
+                Tel / WA: <a href="https://wa.me/6285259398309" target="_blank" rel="noopener noreferrer" class="text-electricBlue font-medium hover:underline">0852 5939 8309</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-electricBlue flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="font-display font-bold text-sm text-slateNavy">Email</div>
+              <p class="text-sm text-slate-500 mt-1">
+                <a href="mailto:info@honicelindonesia.co.id" class="hover:text-electricBlue">info@honicelindonesia.co.id</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Instagram -->
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-electricBlue flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="instagram" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="font-display font-bold text-sm text-slateNavy">Instagram</div>
+              <p class="text-sm text-slate-500 mt-1">
+                <a href="https://instagram.com/honicel.indonesia" target="_blank" rel="noopener noreferrer" class="text-electricBlue font-medium hover:underline">
+                  @honicel.indonesia
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Inquiry Form -->
+      <div class="lg:col-span-7">
+        <div class="p-8 sm:p-10 rounded-3xl bg-iceSurface border border-slate-200/80">
+          <h3 class="font-display text-xl font-bold text-slateNavy">Request a Quote or Sample Kit</h3>
+          <p class="text-xs text-slate-500 mt-1">Fill in your details and our sales engineer will respond within 1 business day.</p>
+
+          <form id="inquiry-form" class="mt-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slateNavy mb-1.5">Full Name *</label>
+                <input type="text" required placeholder="Budi Santoso" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-electricBlue" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slateNavy mb-1.5">Company Name *</label>
+                <input type="text" required placeholder="PT Maju Jaya Manufaktur" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-electricBlue" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slateNavy mb-1.5">Work Email *</label>
+                <input type="email" required placeholder="budi@company.co.id" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-electricBlue" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slateNavy mb-1.5">Phone / WhatsApp *</label>
+                <input type="tel" required placeholder="+62 812 xxxx xxxx" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-electricBlue" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slateNavy mb-1.5">Product Interest</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slateNavy focus:outline-none focus:border-electricBlue">
+                <option>Paper Honeycomb Core</option>
+                <option>Honeycomb Packaging Solutions</option>
+                <option>Custom Die-Cut Honeycomb</option>
+                <option>Honeycomb Pallets</option>
+                <option>Angle Boards / Edge Protectors</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slateNavy mb-1.5">Specifications / Message</label>
+              <textarea rows="3" placeholder="Tell us about your required dimensions, thickness, or application..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-electricBlue"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-full bg-electricBlue hover:bg-electricHover text-white font-semibold text-sm transition-all">
+              Send Inquiry
+            </button>
+          </form>
+
+          <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-sm font-medium text-center">
+            Thank you! Your inquiry has been received by PT. Honicel Indonesia.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slateDark text-slate-400 py-14 px-5 sm:px-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="space-y-3">
+        <!-- White Version of Honicel Logo -->
+        <svg class="h-7 w-auto" viewBox="0 0 330 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 12H23.5V34.5C26.5 30.2 31.8 27.8 38.2 27.8C48.8 27.8 55.5 34.8 55.5 46.5V72H42V48.5C42 42.2 38.5 38.8 33.2 38.8C27.5 38.8 23.5 42.5 23.5 49V72H10V12Z" fill="#FFFFFF"/>
+          <polygon points="90,23 114,37 114,65 90,79 66,65 66,37" fill="#1677FF"/>
+          <path d="M126 29H139V34.8C142.2 30.3 147.6 27.8 154.2 27.8C164.8 27.8 171.5 34.8 171.5 46.5V72H158V48.5C158 42.2 154.5 38.8 149.2 38.8C143.5 38.8 139.5 42.5 139.5 49V72H126V29Z" fill="#FFFFFF"/>
+          <rect x="184" y="29" width="13.5" height="43" fill="#FFFFFF"/>
+          <circle cx="190.75" cy="15.5" r="7.5" fill="#1677FF"/>
+          <path d="M232.5 73.2C218.5 73.2 208.5 63.5 208.5 50.5C208.5 37.5 218.5 27.8 232.5 27.8C243.5 27.8 251.5 33.4 254.2 42.2H240.5C238.8 39.4 236 38 232.5 38C225.8 38 221.8 43 221.8 50.5C221.8 58 225.8 63 232.5 63C236.2 63 239 61.5 240.8 58.6H254.5C251.6 67.5 243.5 73.2 232.5 73.2Z" fill="#FFFFFF"/>
+          <path d="M283.5 73.2C269.2 73.2 259.8 63.8 259.8 50.5C259.8 37.2 269.2 27.8 283.2 27.8C297.2 27.8 306 37.2 306 50.2C306 51.6 305.9 53 305.7 54.2H273C274 60 278 63.2 283.8 63.2C288.2 63.2 291.2 61.4 292.6 58.6H305.5C303.2 67.6 294.8 73.2 283.5 73.2ZM273.2 45.8H292.8C292 40.5 288.2 37.5 283.2 37.5C278 37.5 274.2 40.5 273.2 45.8Z" fill="#FFFFFF"/>
+          <rect x="315" y="12" width="13.5" height="60" fill="#FFFFFF"/>
+        </svg>
+        <p class="text-xs text-slate-400 max-w-sm">
+          PT. Honicel Indonesia — Jalan Raya Panjunan No. 4, Babatan, Sukodono, Sidoarjo, Jawa Timur 61258.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:items-end gap-3 text-xs">
+        <a href="https://instagram.com/honicel.indonesia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slateNavy text-white hover:bg-electricBlue transition-colors font-medium">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          <span>Follow @honicel.indonesia</span>
+        </a>
+        <div>© 2026 PT. Honicel Indonesia. All Rights Reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Inquiry Form Feedback
+    document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
