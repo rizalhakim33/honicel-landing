@@ -41,6 +41,13 @@ export const SITE = {
   copyrightYear: 2026,
 } as const;
 
+/** Gambar Open Graph / Twitter share (hero.png, 1672×941). */
+export const OG_IMAGE = {
+  url: "/hero.png",
+  width: 1672,
+  height: 941,
+} as const;
+
 export const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/products", label: "Products" },

@@ -13,7 +13,7 @@ import ProductVisual from "@/components/ProductVisual";
 import { getContent, productWhatsAppUrl, type Product } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, localizedPath, type Locale } from "@/lib/i18n";
-import { SITE } from "@/lib/site";
+import { OG_IMAGE, SITE } from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -62,11 +62,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${product.name} | ${SITE.name}`,
       description,
       locale: dict.meta.ogLocale,
+      images: [{ ...OG_IMAGE, alt: dict.meta.ogAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: `${product.name} | ${SITE.name}`,
       description,
+      images: [OG_IMAGE.url],
     },
   };
 }

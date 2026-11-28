@@ -7,7 +7,7 @@ import TopBar from "@/components/TopBar";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
-import { SITE } from "@/lib/site";
+import { OG_IMAGE, SITE } from "@/lib/site";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, locales, localizedPath, type Locale } from "@/lib/i18n";
 
@@ -68,20 +68,13 @@ export async function generateMetadata({
       siteName: SITE.name,
       title: dict.meta.title,
       description: dict.meta.description,
-      images: [
-        {
-          url: "/opengraph-image",
-          width: 1200,
-          height: 630,
-          alt: dict.meta.ogAlt,
-        },
-      ],
+      images: [{ ...OG_IMAGE, alt: dict.meta.ogAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: dict.meta.title,
       description: dict.meta.description,
-      images: ["/opengraph-image"],
+      images: [OG_IMAGE.url],
     },
     robots: {
       index: true,

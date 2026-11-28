@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { getContent, productWhatsAppUrl } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, localizedPath, type Locale } from "@/lib/i18n";
-import { SITE } from "@/lib/site";
+import { OG_IMAGE, SITE } from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${dict.meta.productsTitle} | ${SITE.name}`,
       description: dict.meta.productsOgDescription,
       locale: dict.meta.ogLocale,
+      images: [{ ...OG_IMAGE, alt: dict.meta.ogAlt }],
     },
   };
 }
