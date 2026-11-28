@@ -46,7 +46,7 @@ public/
 | --- | --- |
 | `<title>` / meta description | `metadata` di `layout.tsx` (template + default) dan `page.tsx` |
 | Canonical & metadataBase | `alternates.canonical` + `metadataBase` |
-| Open Graph & Twitter Card | `openGraph`, `twitter`, + OG image otomatis (`opengraph-image.tsx`) |
+| Open Graph & Twitter Card | `openGraph`, `twitter`, + gambar OG `public/hero.png` |
 | Robots & crawler | `robots` metadata + file `robots.ts` (allow, disallow `/_next/` & `/api/`) |
 | Sitemap | `sitemap.ts` → `/sitemap.xml` |
 | Structured data (JSON-LD) | Homepage: `Organization`, `LocalBusiness/Manufacturer`, `WebSite`, `WebPage`, `BreadcrumbList`, `ItemList`, `FAQPage`. `/products`: `CollectionPage` + `ItemList`. Detail produk: `Product` + `BreadcrumbList` + `FAQPage` |
@@ -58,7 +58,7 @@ public/
 
 ### Sebelum online
 
-1. Ganti `SITE.url` di `src/lib/site.ts` (sekarang `https://honicelindonesia.co.id`).
+1. URL otomatis mengikuti hosting (Vercel/Netlify/Cloudflare) atau host saat `dev`; set env `SITE_URL` hanya jika ingin override manual.
 2. Submit `https://<domain>/sitemap.xml` ke **Google Search Console** & **Bing Webmaster**.
 3. Validasi JSON-LD: <https://search.google.com/test/rich-results>
 4. Cek Core Web Vitals: <https://pagespeed.web.dev>

@@ -1,4 +1,37 @@
 /**
+ * URL deployment terdeteksi otomatis dari environment hosting:
+ * - Vercel  : VERCEL_URL (preview) / VERCEL_PROJECT_PRODUCTION_URL (production)
+ * - Netlify : URL
+ * - Cloudflare Pages : CF_PAGES_URL
+ * - Override manual (opsional): SITE_URL
+ * null = tidak diketahui (mis. localhost / VPS biasa) → metadata tetap relatif
+ * sehingga otomatis mengikuti host yang sedang dipakai.
+ */
+function detectDeploymentUrl(): string | null {
+  const vercel =
+    process.env.VERCEL_ENV === "production"
+      ? process.env.VERCEL_PROJECT_PRODUCTION_URL
+      : process.env.VERCEL_URL;
+
+  const candidate =
+    process.env.SITE_URL ||
+    vercel ||
+    process.env.URL ||
+    process.env.CF_PAGES_URL;
+
+  if (!candidate) return null;
+  const trimmed = candidate.trim().replace(/\/+$/, "");
+  return trimmed.startsWith("http") ? trimmed : `https://${trimmed}`;
+}
+
+/**
+ * Basis URL absolut versi deployment ini. `null` saat tidak terdeteksi
+ * (mis. localhost), sehingga canonical/OG image ditulis relatif dan
+ * mengikuti domain yang membuka halaman.
+ */
+export const SITE_URL = detectDeploymentUrl();
+
+/**
  * Single source of truth untuk seluruh data brand / kontak.
  * Dipakai oleh: metadata SEO, JSON-LD, sitemap, robots, dan komponen UI.
  */
@@ -6,8 +39,8 @@ export const SITE = {
   name: "PT. Honicel Indonesia",
   shortName: "Honicel Indonesia",
   tagline: "First in Paper Honeycomb Technology",
-  /** Ganti dengan domain produksi Anda. */
-  url: "https://honicelindonesia.co.id",
+  /** Domain kanonik cadangan untuk sitemap & JSON-LD (selalu absolut). */
+  url: SITE_URL ?? "https://honicelindonesia.co.id",
   description:
     "PT. Honicel Indonesia menyediakan paper honeycomb eco-friendly: core material, packaging, pallet, dan angle board berkekuatan tinggi dengan teknologi Belanda sejak 1956.",
   locale: "en_ID",

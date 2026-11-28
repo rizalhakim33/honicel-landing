@@ -7,6 +7,7 @@ import TopBar from "@/components/TopBar";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import { getMetadataBase } from "@/lib/metadata-base";
 import { OG_IMAGE, SITE } from "@/lib/site";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, locales, localizedPath, type Locale } from "@/lib/i18n";
@@ -42,7 +43,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
 
   return {
-    metadataBase: new URL(SITE.url),
+    metadataBase: await getMetadataBase(),
     title: {
       default: dict.meta.title,
       template: `%s | ${SITE.name}`,

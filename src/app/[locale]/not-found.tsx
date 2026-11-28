@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 
 import { getActiveDictionary, getActiveLocale } from "@/lib/server-i18n";
 import { localizedPath } from "@/lib/i18n";
-import { SITE } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
+  ...(SITE_URL ? { metadataBase: new URL(SITE_URL) } : {}),
   title: "Page Not Found",
   robots: { index: false },
 };

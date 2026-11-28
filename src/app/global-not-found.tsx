@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import { SITE } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -17,7 +17,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
+  ...(SITE_URL ? { metadataBase: new URL(SITE_URL) } : {}),
   title: "Page Not Found | PT. Honicel Indonesia",
   robots: { index: false },
 };
