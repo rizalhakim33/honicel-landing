@@ -73,7 +73,7 @@ export const dictionaryId: Dictionary = {
     titleLine1: "Keahlian Global,",
     titleLine2: "Kekuatan Lokal.",
     description:
-      "Sejak 1956 kami menghadirkan paper honeycomb yang ramah lingkungan dan kuat: hasil rekayasa Belanda, diproduksi di Indonesia, disesuaikan dengan kebutuhan Anda.",
+      "Sejak 1956 kami membuat paper honeycomb yang ringan, kuat, dan bisa didaur ulang. Rekayasa Belanda, produksi Sidoarjo, spesifikasi menyesuaikan kebutuhan Anda.",
     ctaProducts: "Lihat Produk Kami",
     ctaSustainability: "Komitmen Kami pada Lingkungan",
     heritage: "Warisan",
@@ -91,7 +91,7 @@ export const dictionaryId: Dictionary = {
     eyebrow: "Produk & Solusi",
     title: "Kuat, ringan, dan ramah lingkungan.",
     subtitle:
-      "Mulai dari inti panel sandwich sampai pallet ekspor heavy-duty dan pelindung tepi.",
+      "Dari inti panel sandwich sampai pallet ekspor dan pelindung tepi — semuanya dari kertas yang bisa didaur ulang.",
     viewAll: "Lihat semua produk",
     inquire: "Tanya",
     inquireAria: (name) => `Tanya tentang ${name}`,
@@ -169,16 +169,17 @@ export const dictionaryId: Dictionary = {
     eyebrow: "Produk & Solusi",
     title: "Kuat, ringan, dan ramah lingkungan.",
     description:
-      "Mulai dari inti panel sandwich sampai pallet ekspor heavy-duty dan pelindung tepi — semua produk Honicel terbuat dari kertas kraft yang bisa didaur ulang dan bisa dibuat sesuai beban, dimensi, serta aplikasi Anda.",
+      "Ada barang yang terlalu berat, terlalu rapuh, atau terlalu mahal untuk dikemas asal-asalan. Di halaman ini Anda bisa memilih material yang sesuai: inti panel, bantalan, insert die-cut, pallet ekspor, sampai pelindung tepi. Semuanya dari kertas kraft yang bisa didaur ulang, dan semuanya bisa kami sesuaikan dengan beban serta dimensi Anda.",
     catalogAria: "Katalog produk",
     detailsAria: (name) => `Lihat detail ${name}`,
     viewDetails: "Lihat detail",
     customTitle: "Pesanan Custom & Grosir",
     customText:
-      "Belum menemukan ukuran yang pas? Engineer kami bisa merancang ukuran sel, ketebalan, dan bentuk die-cut sesuai beban dan dimensi Anda.",
+      "Belum ada ukuran yang pas di daftar? Justru itu yang paling sering kami kerjakan. Kirim dimensi dan bebannya, engineer kami yang merancang ukuran sel, ketebalan, dan bentuk potongnya.",
     consult: "Konsultasi dengan Engineer Kami",
     ctaTitle: "Minta harga, datasheet, atau paket sampel",
-    ctaText: "Dibalas dalam 1 hari kerja — pabrik kami di Sidoarjo, Jawa Timur.",
+    ctaText:
+      "Dibalas dalam 1 hari kerja, lengkap dengan saran spesifikasi — pabrik kami di Sidoarjo, Jawa Timur.",
     chat: "Chat via WhatsApp",
     inquiry: "Isi Formulir",
   },
@@ -188,7 +189,7 @@ export const dictionaryId: Dictionary = {
     overview: "Ringkasan",
     customSpecTitle: "Butuh spesifikasi khusus?",
     customSpecText:
-      "Kirim kebutuhan beban, dimensi, dan aplikasi Anda — engineer kami membalas dalam 1 hari kerja.",
+      "Ceritakan beban, dimensi, dan cara produk Anda dikirim. Kami balas dalam 1 hari kerja dengan saran spesifikasi, bukan sekadar daftar harga.",
     specifications: "Spesifikasi",
     keyFeatures: "Keunggulan",
     applications: "Aplikasi",
@@ -196,7 +197,7 @@ export const dictionaryId: Dictionary = {
     related: "Produk Terkait",
     ctaTitle: (name) => `Siap membahas ${name}?`,
     ctaText:
-      "Dapatkan harga, datasheet teknis, atau paket sampel — sales engineer kami membalas dalam 1 hari kerja.",
+      "Minta harga, datasheet, atau paket sampel. Sales engineer kami membalas dalam 1 hari kerja, lengkap dengan saran spesifikasi untuk kebutuhan Anda.",
     chat: "Chat via WhatsApp",
     inquiry: "Isi Formulir",
     visualCaption: "Produk",

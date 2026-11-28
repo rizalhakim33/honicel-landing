@@ -1,55 +1,54 @@
+import Image from "next/image";
+
 type Props = {
-  /** Warna aksen inti heksagon */
-  accent?: string;
-  label?: string;
+  /** Path gambar produk, mis. /products/honeycomb-pallets.jpg */
+  src: string;
+  /** Alt text — biasanya nama produk. */
+  alt: string;
   /** Label kecil di atas nama produk */
   caption?: string;
-  /** Badge di kanan bawah */
+  /** Badge di kanan bar bawah */
   recyclableLabel?: string;
+  /** Set true untuk gambar hero (LCP) di halaman detail produk. */
+  priority?: boolean;
+  sizes?: string;
 };
 
-/**
- * Visual heksagon dekoratif untuk halaman produk
- * (pengganti foto produk — silakan ganti dengan next/image saat foto tersedia).
- */
+/** Kartu foto produk dengan bar label di bagian bawah. */
 export default function ProductVisual({
-  accent = "#1677FF",
-  label = "Honeycomb Structure",
+  src,
+  alt,
   caption = "Product",
-  recyclableLabel = "100% Recyclable",
+  recyclableLabel,
+  priority = false,
+  sizes = "(min-width: 1024px) 480px, 100vw",
 }: Props) {
   return (
-    <div className="relative flex aspect-[4/3] w-full items-center justify-center rounded-3xl border border-slate-200/80 bg-white p-8 shadow-sm">
-      <svg
-        className="h-full w-full"
-        viewBox="0 0 240 240"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-        focusable="false"
-      >
-        <polygon points="120,24 156,45 156,87 120,108 84,87 84,45" stroke="#CBD5E1" strokeWidth="2.5" fill="#F8FAFC" />
-        <polygon points="156,87 192,108 192,150 156,171 120,150 120,108" stroke="#CBD5E1" strokeWidth="2.5" fill="#F8FAFC" />
-        <polygon points="84,87 120,108 120,150 84,171 48,150 48,108" stroke="#CBD5E1" strokeWidth="2.5" fill="#F8FAFC" />
-        <polygon points="120,150 156,171 156,213 120,234 84,213 84,171" stroke="#CBD5E1" strokeWidth="2.5" fill="#F8FAFC" />
-        <polygon points="120,78 156,99 156,141 120,162 84,141 84,99" fill={accent} />
-        <circle cx="182" cy="54" r="10" fill="#2B394A" />
-      </svg>
+    <figure className="w-full overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-sm">
+      <div className="relative aspect-[4/3] w-full bg-white">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          priority={priority}
+          sizes={sizes}
+          className="object-contain p-4"
+        />
+      </div>
 
-      <div className="absolute right-5 bottom-5 left-5 flex items-center justify-between rounded-2xl border border-slate-200/80 bg-white/95 px-4 py-3 backdrop-blur">
-        <div>
+      <figcaption className="flex items-center justify-between gap-3 border-t border-slate-100 px-5 py-4">
+        <div className="min-w-0">
           <div className="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
             {caption}
           </div>
-          <div className="text-sm font-bold text-slate-navy">{label}</div>
+          <div className="truncate text-sm font-bold text-slate-navy">{alt}</div>
         </div>
-        <span
-          className="rounded-lg px-2.5 py-1 text-xs font-bold text-white"
-          style={{ backgroundColor: accent }}
-        >
-          {recyclableLabel}
-        </span>
-      </div>
-    </div>
+        {recyclableLabel && (
+          <span className="shrink-0 rounded-lg bg-electric-blue px-2.5 py-1 text-xs font-bold whitespace-nowrap text-white">
+            {recyclableLabel}
+          </span>
+        )}
+      </figcaption>
+    </figure>
   );
 }

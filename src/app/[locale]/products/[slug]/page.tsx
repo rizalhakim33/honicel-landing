@@ -86,6 +86,7 @@ function JsonLd({ locale, product }: { locale: Locale; product: Product }) {
         description: product.description,
         sku: product.slug,
         url,
+        image: `${SITE.url}/products/${product.slug}.jpg`,
         brand: { "@type": "Brand", name: SITE.name },
         manufacturer: { "@id": `${SITE.url}/#organization` },
         category: product.badge,
@@ -196,10 +197,11 @@ export default async function ProductPage({ params }: Props) {
 
             <div className="lg:col-span-5">
               <ProductVisual
-                accent={accent}
-                label={product.name}
+                src={`/products/${product.slug}.jpg`}
+                alt={product.name}
                 caption={t.visualCaption}
                 recyclableLabel={t.recyclable}
+                priority
               />
             </div>
           </div>

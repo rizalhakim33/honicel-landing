@@ -5,15 +5,15 @@ const products: Content["products"] = [
     slug: "paper-honeycomb-core",
     name: "Honeycomb Core Kertas",
     description:
-      "Inti heksagonal dari kertas yang ringan tapi kaku. Banyak dipakai untuk pintu flush, panel furnitur, partisi kantor, dan dinding akustik.",
+      "Pintu dan panel jadi berat, ongkos kirim ikut naik. Inti honeycomb ini memangkas sampai 85% berat tanpa mengorbankan kekakuan.",
     badge: "Expanded & Unexpanded",
     icon: "hexagon",
     tone: "blue",
     headline:
-      "Inti kertas heksagonal yang ringan untuk pintu flush, panel furnitur, dan partisi",
+      "Ringan sampai 85%, tetap kaku — inti panel untuk pintu, furnitur, dan partisi",
     longDescription: [
-      "Paper honeycomb core adalah bagian struktural utama sebuah panel sandwich. Bentuknya sel heksagonal dari kertas kraft yang memberi kekakuan dan kekuatan tekan besar, dengan berat sampai 85% lebih ringan dibanding kayu solid, MDF, atau particle board. Kami menyediakan dua format: expanded (sudah terbuka, siap pakai) dan unexpanded (datar, siap dilem), supaya Anda bisa menghemat ruang penyimpanan dan biaya laminasi.",
-      "Semua core dibuat dengan rekayasa honeycomb asal Belanda yang terus disempurnakan sejak 1956. Ukuran sel, ketebalan, kerapatan, dan dimensi panel bisa disesuaikan dengan kebutuhan Anda. Hasilnya core yang rata, stabil, dan bisa didaur ulang 100% untuk mendukung target material ESG dan bangunan hijau.",
+      "Pintu flush dan panel furnitur yang diisi kayu solid atau MDF memang kokoh, tapi beratnya ikut membebani engsel, menaikkan biaya kirim, dan menyulitkan pemasangan. Belum lagi panel yang mulai melengkung setelah dipakai beberapa lama.",
+      "Paper honeycomb core menjawabnya dengan struktur sel heksagonal dari kertas kraft: 95% udara, 5% material, tapi kekakuan dan kekuatan tekannya tetap tinggi. Hasilnya panel yang rata dan stabil, dengan berat sampai 85% lebih ringan. Pilih expanded yang siap pakai atau unexpanded yang datar dan hemat tempat, dengan ukuran sel serta ketebalan yang kami sesuaikan untuk Anda.",
     ],
     features: [
       {
@@ -69,15 +69,15 @@ const products: Content["products"] = [
     slug: "honeycomb-packaging-solutions",
     name: "Solusi Kemasan Honeycomb",
     description:
-      "Papan, bantalan, dan separator honeycomb yang menahan benturan, dibuat sebagai pengganti EPS, thermocol, dan busa plastik yang bisa didaur ulang 100%.",
+      "Barang pecah di jalan berarti retur, klaim, dan nama baik yang taruhannya. Bantalan honeycomb melindungi tanpa plastik, dan bisa didaur ulang 100%.",
     badge: "Perlindungan Benturan & Beban",
     icon: "box",
     tone: "blue",
     headline:
-      "Bantalan honeycomb pengganti EPS, thermocol, dan busa plastik — bisa didaur ulang",
+      "Lindungi barang rapuh tanpa EPS — bantalan honeycomb yang bisa didaur ulang",
     longDescription: [
-      "Papan, bantalan, dan separator honeycomb menyerap benturan lewat dinding sel heksagonalnya. Perlindungannya andal, tanpa perlu plastik sama sekali. Karena bahannya bisa didaur ulang 100% dan mudah terurai, urusan kepatuhan limbah kemasan jadi lebih sederhana dan laporan keberlanjutan Anda lebih kuat.",
-      "Kami merancang bantalan sesuai kerapuhan produk Anda. Ketebalan papan, ukuran sel, dan bentuk die-cut disesuaikan dengan tinggi jatuh, beban tumpukan, dan bentuk produk — mulai dari peralatan rumah tangga dan kaca sampai komponen otomotif dan elektronik presisi.",
+      "Satu karton penyok sudah cukup untuk memicu retur, klaim asuransi, dan pelanggan yang kecewa. Bantalan EPS atau bubble wrap memang murah di awal, tapi rawan pecah, meninggalkan serpihan, dan makin banyak negara menolak kemasan berbahan plastik.",
+      "Papan dan bantalan honeycomb menyerap benturan lewat dinding sel heksagonal, jadi barang tetap aman tanpa satu gram plastik. Ketebalan, ukuran sel, dan bentuk potongnya kami sesuaikan dengan tinggi jatuh dan berat produk Anda. Begitu sampai di tujuan, kemasannya masuk alur daur ulang kertas, bukan menumpuk di TPA.",
     ],
     features: [
       {
@@ -133,15 +133,15 @@ const products: Content["products"] = [
     slug: "custom-die-cut-honeycomb",
     name: "Honeycomb Die-Cut Custom",
     description:
-      "Insert dan cradle die-cut presisi, dibuat supaya komponen otomotif, peralatan rumah tangga, kaca, dan elektronik yang rentan tetap aman.",
+      "Insert generik bikin komponen bergeser dan tergores di jalan. Insert die-cut ini dibentuk mengikuti produk Anda, bukan sebaliknya.",
     badge: "Bentuk & Ukuran Sesuai Pesanan",
     icon: "scissors",
     tone: "blue",
     headline:
-      "Insert & cradle honeycomb die-cut presisi untuk komponen rapuh bernilai tinggi",
+      "Insert yang benar-benar pas — die-cut mengikuti bentuk komponen Anda",
     longDescription: [
-      "Insert asal jadi hanya cocok untuk produk asal jadi. Tim engineering kami mengubah gambar, sampel, atau file CAD Anda menjadi insert honeycomb die-cut presisi yang menopang komponen tepat di titik yang butuh dukungan. Hasilnya tidak ada lagi pergeseran, tekanan di satu titik, atau kerusakan akibat benturan saat handling dan ekspor.",
-      "Mulai dari komponen otomotif dan rakitan peralatan rumah tangga sampai panel kaca dan elektronik sensitif, setiap solusi die-cut dibuat prototipenya dulu, diuji dengan kebutuhan tumpukan dan jatuh Anda, baru diproduksi memakai mesin Eropa di Sidoarjo, Jawa Timur.",
+      "Komponen mahal bisa tergores atau bengkok hanya karena bergeser sedikit di dalam karton. Insert busa yang dijual umum sering tidak pas: menekan di titik yang salah, meninggalkan bekas, dan tidak melindungi bagian yang paling rapuh.",
+      "Kami ubah gambar, sampel, atau file CAD Anda menjadi insert honeycomb die-cut presisi yang menopang komponen tepat di titik yang butuh dukungan. Tidak ada lagi pergeseran atau tekanan di satu titik. Prototipe dibuat lebih dulu dan diuji dengan kebutuhan tumpukan serta tinggi jatuh Anda, baru masuk produksi di Sidoarjo.",
     ],
     features: [
       {
@@ -197,15 +197,15 @@ const products: Content["products"] = [
     slug: "honeycomb-pallets",
     name: "Pallet Honeycomb",
     description:
-      "Pallet kertas 2-way dan 4-way yang ringan dan bebas fumigasi, pengganti pallet kayu untuk pengiriman ekspor lewat udara maupun laut.",
+      "Pallet kayu berarti fumigasi, sertifikat, dan risiko kargo ditahan. Pallet kertas ini bebas ISPM-15 dan jauh lebih ringan.",
     badge: "Bebas ISPM-15",
     icon: "layers",
     tone: "slate",
     headline:
-      "Pallet honeycomb bebas fumigasi untuk ekspor udara & laut — bebas ISPM-15",
+      "Ekspor tanpa fumigasi — pallet kertas yang bebas ISPM-15",
     longDescription: [
-      "Pallet kayu berarti Anda harus mengurus heat treatment atau fumigasi, inspeksi hama, dan biaya penggantian. Pallet honeycomb dibuat dari 100% kertas kraft, jadi otomatis bebas dari persyaratan ISPM-15: tanpa sertifikat perlakuan, tanpa kargo ditolak, tanpa pengiriman tertunda.",
-      "Tersedia dalam konfigurasi 2-way dan 4-way, pallet ini sanggup menahan beban ekspor sekaligus jauh lebih ringan. Pallet yang ringan berarti biaya bahan bakar udara lebih rendah, handling manual lebih mudah, dan emisi transportasi berkurang. Setelah selesai dipakai, pallet langsung masuk alur daur ulang kertas.",
+      "Pallet kayu memaksa Anda mengurus heat treatment atau fumigasi, inspeksi hama, dan sertifikat sebelum barang berangkat. Kalau ada satu dokumen yang terlewat, kargo bisa tertahan di pelabuhan dan jadwal pengiriman meleset.",
+      "Pallet honeycomb dibuat dari 100% kertas kraft, jadi otomatis bebas ISPM-15: tanpa perlakuan panas, tanpa sertifikat tambahan, tanpa risiko ditolak. Tersedia 2-way dan 4-way, tetap kuat menahan beban ekspor, dan jauh lebih ringan sehingga biaya freight serta emisi transportasi ikut turun. Selesai dipakai, pallet masuk alur daur ulang kertas.",
     ],
     features: [
       {
@@ -261,15 +261,15 @@ const products: Content["products"] = [
     slug: "angle-boards-edge-protectors",
     name: "Angle Board / Pelindung Tepi",
     description:
-      "Komponen kertas kraft profil L, U, dan datar untuk memperkuat muatan berpalet dan mencegah sudut karton penyok.",
+      "Strap terlalu kencang bisa memotong karton dan merusak sudut. Angle board ini menyebar tekanannya, muatan tetap rapi sampai tujuan.",
     badge: "Profil L, U & Datar",
     icon: "shield-check",
     tone: "slate",
     headline:
-      "Angle board kraft profil L & U untuk memperkuat muatan berpalet",
+      "Sudut aman, strapping kuat — angle board untuk muatan berpalet",
     longDescription: [
-      "Sudut adalah titik pertama yang gagal pada kargo berpalet: strap memotong karton, sudut penyok karena tegangan strapping, dan tumpukan jadi miring selama perjalanan. Angle board dan pelindung tepi honeycomb menyebar tekanan itu sepanjang tepi, sehingga karton tetap tegak dan muatan stabil dari lantai pabrik sampai gudang tujuan.",
-      "Tersedia dalam bentuk L, U, dan kertas kraft datar. Semuanya bisa didaur ulang dan bisa dipadukan dengan pallet serta kemasan honeycomb untuk sistem pengemasan ekspor yang bebas plastik.",
+      "Sudut adalah titik pertama yang gagal pada kargo berpalet. Strap menekan karton, sudut penyok, tumpukan mulai miring — dan kerusakannya baru ketahuan setelah barang tiba di gudang tujuan.",
+      "Angle board dan pelindung tepi honeycomb menyebar tekanan sepanjang tepi, jadi karton tetap tegak dan muatan stabil dari lantai pabrik sampai tujuan. Tersedia profil L, U, dan datar, semuanya bisa didaur ulang dan dipadukan dengan pallet serta kemasan honeycomb untuk pengiriman bebas plastik.",
     ],
     features: [
       {

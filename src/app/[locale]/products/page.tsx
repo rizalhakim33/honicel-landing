@@ -1,35 +1,16 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  ArrowRight,
-  Box,
-  Hexagon,
-  Layers,
-  Scissors,
-  ShieldCheck,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowRight, Box } from "lucide-react";
 
 import Breadcrumb from "@/components/Breadcrumb";
-import {
-  getContent,
-  productWhatsAppUrl,
-  type Product,
-} from "@/lib/content";
+import { getContent, productWhatsAppUrl } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, localizedPath, type Locale } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string }> };
-
-const ICONS: Record<Product["icon"], LucideIcon> = {
-  hexagon: Hexagon,
-  box: Box,
-  scissors: Scissors,
-  layers: Layers,
-  "shield-check": ShieldCheck,
-};
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: rawLocale } = await params;
@@ -154,8 +135,6 @@ export default async function ProductsPage({ params }: Props) {
         <div className="mx-auto max-w-6xl">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => {
-              const Icon = ICONS[product.icon];
-              const blue = product.tone === "blue";
               const href = localizedPath(locale, `/products/${product.slug}`);
 
               return (
@@ -164,14 +143,14 @@ export default async function ProductsPage({ params }: Props) {
                   className="group relative flex flex-col justify-between rounded-3xl border border-slate-200/80 bg-white p-7 transition-all hover:border-electric-blue"
                 >
                   <div>
-                    <div
-                      className={`mb-6 flex h-12 w-12 items-center justify-center rounded-2xl transition-colors ${
-                        blue
-                          ? "bg-blue-50 text-electric-blue group-hover:bg-electric-blue group-hover:text-white"
-                          : "bg-slate-100 text-slate-navy group-hover:bg-slate-navy group-hover:text-white"
-                      }`}
-                    >
-                      <Icon className="h-6 w-6" aria-hidden="true" />
+                    <div className="relative mb-5 aspect-[4/3] overflow-hidden rounded-2xl border border-slate-100 bg-white">
+                      <Image
+                        src={`/products/${product.slug}.jpg`}
+                        alt={product.name}
+                        fill
+                        sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
+                        className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
+                      />
                     </div>
 
                     <h2 className="font-display text-xl font-bold text-slate-navy">
