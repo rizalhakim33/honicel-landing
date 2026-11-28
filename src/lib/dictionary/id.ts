@@ -28,7 +28,7 @@ export const dictionaryId: Dictionary = {
     productsDescription:
       "Katalog produk PT. Honicel Indonesia: inti paper honeycomb, kemasan honeycomb, die-cut custom, pallet kertas bebas fumigasi, dan angle board. Semua bisa didaur ulang dan dibuat sesuai spesifikasi Anda.",
     productsOgDescription:
-      "Inti honeycomb, kemasan, die-cut custom, pallet kertas, dan angle board — bisa didaur ulang dan dibuat sesuai kebutuhan.",
+      "Honeycomb core, kemasan, die-cut custom, pallet kertas, dan angle board — bisa didaur ulang dan dibuat sesuai kebutuhan.",
     aboutTitle: "Tentang Kami — Paper Honeycomb dengan Teknologi Belanda",
     aboutDescription:
       "PT. Honicel Indonesia memproduksi paper honeycomb ramah lingkungan di Sidoarjo sejak 1956, sebagai bagian dari jaringan Honicel dari Belanda.",
@@ -84,25 +84,25 @@ export const dictionaryId: Dictionary = {
     eyebrow: "Tentang Kami",
     title: "Kemasan Cerdas untuk Masa Depan yang Lebih Baik.",
     p1Rest:
-      "sudah dikenal luas di industri paper honeycomb dan berkomitmen menghadirkan material inti yang ringan, kuat, dan ramah lingkungan.",
+      "sudah dikenal luas di industri paper honeycomb dan berkomitmen menghadirkan core material yang ringan, kuat, dan ramah lingkungan.",
     p2: "Kami bagian dari jaringan Honicel yang berpusat di Belanda, jadi inovasi dan standar ekonomi sirkular dari sana kami bawa ke industri manufaktur, furnitur, konstruksi, dan logistik di Indonesia.",
   },
   productsSection: {
     eyebrow: "Produk & Solusi",
     title: "Kuat, ringan, dan ramah lingkungan.",
     subtitle:
-      "Dari inti panel sandwich sampai pallet ekspor dan pelindung tepi — semuanya dari kertas yang bisa didaur ulang.",
+      "Dari sandwich panel, pallet ekspor hingga Corner Protector (pelindung tepi) — semuanya dari kertas yang bisa didaur ulang.",
     viewAll: "Lihat semua produk",
     inquire: "Tanya",
     inquireAria: (name) => `Tanya tentang ${name}`,
     rdTitle: "Teknologi & R&D Custom",
     rdText:
-      "Dengan mesin Eropa dan tim R&D internal, kami bisa merancang spesifikasi khusus mengikuti beban dan dimensi yang Anda butuhkan.",
+      "Dengan mesin terbarukan dan tim R&D internal, kami bisa merancang spesifikasi khusus mengikuti beban dan dimensi yang Anda butuhkan.",
     rdCta: "Konsultasi dengan Engineer Kami",
   },
   sustainability: {
-    eyebrow: "Keberlanjutan",
-    title: "Ramah Lingkungan Sejak Dirancang.",
+    eyebrow: "Sustainability",
+    title: "Eco-Friendly by Design.",
     p: "Produk kami dibuat dari kertas kraft daur ulang, jadi bisa didaur ulang 100% dan mudah terurai. Honicel Indonesia ikut mendorong ekonomi sirkular dengan menggantikan plastik, foam, dan EPS-Thermocol memakai material berbasis kertas.",
     fscStrong: "Bersertifikat FSC®",
     fscRest:
@@ -177,7 +177,7 @@ export const dictionaryId: Dictionary = {
     customText:
       "Belum ada ukuran yang pas di daftar? Justru itu yang paling sering kami kerjakan. Kirim dimensi dan bebannya, engineer kami yang merancang ukuran sel, ketebalan, dan bentuk potongnya.",
     consult: "Konsultasi dengan Engineer Kami",
-    ctaTitle: "Minta harga, datasheet, atau paket sampel",
+    ctaTitle: "Dapatkan harga, datasheet, atau paket sampel",
     ctaText:
       "Dibalas dalam 1 hari kerja, lengkap dengan saran spesifikasi — pabrik kami di Sidoarjo, Jawa Timur.",
     chat: "Chat via WhatsApp",
@@ -189,7 +189,7 @@ export const dictionaryId: Dictionary = {
     overview: "Ringkasan",
     customSpecTitle: "Butuh spesifikasi khusus?",
     customSpecText:
-      "Ceritakan beban, dimensi, dan cara produk Anda dikirim. Kami balas dalam 1 hari kerja dengan saran spesifikasi, bukan sekadar daftar harga.",
+      "Ceritakan kebutuhan Anda. Kami siap membantu untuk mendapatkan spesifikasi produk yang tepat sesuai dengan produk yang Anda inginkan.",
     specifications: "Spesifikasi",
     keyFeatures: "Keunggulan",
     applications: "Aplikasi",
@@ -197,7 +197,7 @@ export const dictionaryId: Dictionary = {
     related: "Produk Terkait",
     ctaTitle: (name) => `Siap membahas ${name}?`,
     ctaText:
-      "Minta harga, datasheet, atau paket sampel. Sales engineer kami membalas dalam 1 hari kerja, lengkap dengan saran spesifikasi untuk kebutuhan Anda.",
+      "Minta harga, datasheet, atau sampel? Tim kami bantu pilihkan spesifikasi yang sesuai.",
     chat: "Chat via WhatsApp",
     inquiry: "Isi Formulir",
     visualCaption: "Produk",
