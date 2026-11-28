@@ -3,14 +3,14 @@ import type { Content } from "./types";
 const products: Content["products"] = [
   {
     slug: "paper-honeycomb-core",
-    name: "Honeycomb Core Kertas",
+    name: "Honeycomb Paper Core",
     description:
       "Pintu dan panel jadi berat, ongkos kirim ikut naik. Inti honeycomb ini memangkas sampai 85% berat tanpa mengorbankan kekakuan.",
     badge: "Expanded & Unexpanded",
     icon: "hexagon",
     tone: "blue",
     headline:
-      "Ringan sampai 85%, tetap kaku — inti panel untuk pintu, furnitur, dan partisi",
+      "Ringan sampai 85%, tetap kaku — core panel untuk pintu, furnitur, dan partisi",
     longDescription: [
       "Pintu flush dan panel furnitur yang diisi kayu solid atau MDF memang kokoh, tapi beratnya ikut membebani engsel, menaikkan biaya kirim, dan menyulitkan pemasangan. Belum lagi panel yang mulai melengkung setelah dipakai beberapa lama.",
       "Paper honeycomb core menjawabnya dengan struktur sel heksagonal dari kertas kraft: 95% udara, 5% material, tapi kekakuan dan kekuatan tekannya tetap tinggi. Hasilnya panel yang rata dan stabil, dengan berat sampai 85% lebih ringan. Pilih expanded yang siap pakai atau unexpanded yang datar dan hemat tempat, dengan ukuran sel serta ketebalan yang kami sesuaikan untuk Anda.",
@@ -268,8 +268,8 @@ const products: Content["products"] = [
     headline:
       "Sudut aman, strapping kuat — angle board untuk muatan berpalet",
     longDescription: [
-      "Sudut adalah titik pertama yang gagal pada kargo berpalet. Strap menekan karton, sudut penyok, tumpukan mulai miring — dan kerusakannya baru ketahuan setelah barang tiba di gudang tujuan.",
-      "Angle board dan pelindung tepi honeycomb menyebar tekanan sepanjang tepi, jadi karton tetap tegak dan muatan stabil dari lantai pabrik sampai tujuan. Tersedia profil L, U, dan datar, semuanya bisa didaur ulang dan dipadukan dengan pallet serta kemasan honeycomb untuk pengiriman bebas plastik.",
+      "Sudut karton adalah bagian yang paling cepat rusak saat dikencangkan dengan strap. Angle board melindungi bagian tersebut. ",
+      "Tekanan strap tersebar di sepanjang tepi, sehingga karton tidak penyok dan tumpukan tetap tegak sampai tujuan. Tersedia dalam bentuk L dan U, dengan pilihan bahan honeycomb atau kertas kraft. Semuanya bisa didaur ulang dan cocok dipakai bersama pallet dan kemasan honeycomb Honicel.",
     ],
     features: [
       {

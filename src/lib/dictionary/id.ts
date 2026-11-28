@@ -169,7 +169,7 @@ export const dictionaryId: Dictionary = {
     eyebrow: "Produk & Solusi",
     title: "Kuat, ringan, dan ramah lingkungan.",
     description:
-      "Ada barang yang terlalu berat, terlalu rapuh, atau terlalu mahal untuk dikemas asal-asalan. Di halaman ini Anda bisa memilih material yang sesuai: inti panel, bantalan, insert die-cut, pallet ekspor, sampai pelindung tepi. Semuanya dari kertas kraft yang bisa didaur ulang, dan semuanya bisa kami sesuaikan dengan beban serta dimensi Anda.",
+      "Barang berat, rapuh, atau mahal butuh kemasan yang benar-benar melindungi. Di sini Anda bisa memilih honeycomb core, cushion pad, insert die-cut, pallet ekspor, sampai edge protector. Semuanya dari kertas kraft yang bisa didaur ulang, dan ukurannya kami sesuaikan dengan beban dan dimensi barang Anda.",
     catalogAria: "Katalog produk",
     detailsAria: (name) => `Lihat detail ${name}`,
     viewDetails: "Lihat detail",
