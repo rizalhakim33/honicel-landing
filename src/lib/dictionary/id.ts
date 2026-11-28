@@ -175,7 +175,7 @@ export const dictionaryId: Dictionary = {
     viewDetails: "Lihat detail",
     customTitle: "Pesanan Custom & Grosir",
     customText:
-      "Belum ada ukuran yang pas di daftar? Justru itu yang paling sering kami kerjakan. Kirim dimensi dan bebannya, engineer kami yang merancang ukuran sel, ketebalan, dan bentuk potongnya.",
+      "Belum ada ukuran yang cocok? Kami buat sesuai pesanan. Cukup kirim dimensi dan spesifikasi, sisanya urusan engineer kami.",
     consult: "Konsultasi dengan Engineer Kami",
     ctaTitle: "Dapatkan harga, datasheet, atau paket sampel",
     ctaText:
