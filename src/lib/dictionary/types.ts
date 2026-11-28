@@ -48,6 +48,7 @@ export type Dictionary = {
     heritage: string;
     dutchTech: string;
     fscAvailable: string;
+    imageAlt: string;
   };
   about: {
     eyebrow: string;

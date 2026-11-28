@@ -77,6 +77,8 @@ export const dictionaryEn: Dictionary = {
     heritage: "Heritage",
     dutchTech: "Dutch Technology",
     fscAvailable: "FSC® Available",
+    imageAlt:
+      "A bee hovering over a Honicel paper honeycomb panel surrounded by green leaves",
   },
   about: {
     eyebrow: "About Us",

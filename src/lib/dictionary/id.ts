@@ -73,12 +73,14 @@ export const dictionaryId: Dictionary = {
     titleLine1: "Keahlian Global,",
     titleLine2: "Kekuatan Lokal.",
     description:
-      "Sejak 1956 kami membuat paper honeycomb yang ringan, kuat, dan bisa didaur ulang. Rekayasa Belanda, produksi Sidoarjo, spesifikasi menyesuaikan kebutuhan Anda.",
+      "Dari Belanda sejak 1956, kini dibuat di Sidoarjo. Paper honeycomb yang ringan, kuat, bisa didaur ulang, dan disesuaikan dengan kebutuhan Anda.",
     ctaProducts: "Lihat Produk Kami",
     ctaSustainability: "Komitmen Kami pada Lingkungan",
     heritage: "Warisan",
     dutchTech: "Teknologi Belanda",
     fscAvailable: "Tersedia FSC®",
+    imageAlt:
+      "Lebah terbang di atas panel paper honeycomb Honicel yang dikelilingi daun hijau",
   },
   about: {
     eyebrow: "Tentang Kami",
