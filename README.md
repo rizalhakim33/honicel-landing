@@ -37,7 +37,8 @@ src/
     site.ts               # Single source of truth: domain, kontak, alamat, menu
     content.ts            # Konten produk (termasuk detail, FAQ, spesifikasi) + FAQ umum
 public/
-  logo.svg                # Logo untuk structured data Organization.logo
+  logo-honicel.png        # Emblem logo (PNG transparan) untuk navbar, footer & structured data
+  logo.svg                # Cadangan logo lama (wordmark SVG)
 ```
 
 ## SEO on-page yang sudah diterapkan

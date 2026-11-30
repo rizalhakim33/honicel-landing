@@ -38,7 +38,7 @@ export const SITE_URL = detectDeploymentUrl();
 export const SITE = {
   name: "PT. Honicel Indonesia",
   shortName: "Honicel Indonesia",
-  tagline: "First in Paper Honeycomb Technology",
+  tagline: "Pioneering Sustainable Honeycomb Technology",
   /** Domain kanonik cadangan untuk sitemap & JSON-LD (selalu absolut). */
   url: SITE_URL ?? "https://honicelindonesia.co.id",
   description:

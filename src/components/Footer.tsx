@@ -15,7 +15,7 @@ export default function Footer({ locale, dict }: Props) {
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
         <div className="space-y-3">
           <a href="#top" aria-label={dict.nav.homeAria}>
-            <Logo variant="light" className="h-7 w-auto" />
+            <Logo variant="light" />
           </a>
           <p className="max-w-sm text-xs text-slate-400">
             {SITE.name} — {SITE.address.full}

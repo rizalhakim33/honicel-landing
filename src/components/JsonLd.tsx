@@ -22,7 +22,7 @@ export default async function JsonLd() {
         name: SITE.name,
         legalName: SITE.name,
         url: SITE.url,
-        logo: `${SITE.url}/logo.svg`,
+        logo: `${SITE.url}/logo-honicel.png`,
         slogan: SITE.tagline,
         foundingDate: SITE.foundingDate,
         email: SITE.email,
@@ -57,7 +57,7 @@ export default async function JsonLd() {
         "@id": `${SITE.url}/#business`,
         name: SITE.name,
         url: SITE.url,
-        image: `${SITE.url}/logo.svg`,
+        image: `${SITE.url}/logo-honicel.png`,
         priceRange: "$$",
         description: dict.meta.description,
         openingHoursSpecification: {

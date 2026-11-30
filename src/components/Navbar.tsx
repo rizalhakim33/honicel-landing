@@ -30,7 +30,7 @@ export default function Navbar({ locale, nav, changeLanguage }: Props) {
           className="focus:outline-none"
           aria-label={nav.homeAria}
         >
-          <Logo />
+          <Logo eager />
         </Link>
 
         <nav
