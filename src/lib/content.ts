@@ -32,5 +32,5 @@ export function productWhatsAppUrl(locale: Locale, productName: string): string 
     locale === "id"
       ? `Halo PT. Honicel Indonesia, saya tertarik dengan ${productName}. Mohon info harga, spesifikasi, dan ketersediaan sampelnya.`
       : `Hello PT. Honicel Indonesia, I am interested in ${productName}. Please share pricing, specifications, and sample availability.`;
-  return `https://wa.me/6285259398309?text=${encodeURIComponent(text)}`;
+  return `https://wa.me/6281325519345?text=${encodeURIComponent(text)}`;
 }

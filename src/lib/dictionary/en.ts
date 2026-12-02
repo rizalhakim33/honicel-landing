@@ -4,7 +4,7 @@ export const dictionaryEn: Dictionary = {
   meta: {
     title: "PT. Honicel Indonesia — Paper Honeycomb Manufacturer & Supplier",
     description:
-      "Trusted paper honeycomb manufacturer & supplier in Indonesia: honeycomb core, packaging, pallets, and angle boards — 100% recyclable. Dutch technology since 1956. WhatsApp 0852 5939 8309.",
+      "Trusted paper honeycomb manufacturer & supplier in Indonesia: honeycomb core, packaging, pallets, and angle boards — 100% recyclable. Dutch technology since 1956. WhatsApp 0813 2551 9345.",
     keywords: [
       "paper honeycomb Indonesia",
       "honeycomb core",
@@ -39,7 +39,7 @@ export const dictionaryEn: Dictionary = {
       "Paper honeycomb solutions for furniture, construction, logistics, automotive, and appliance industries — custom-engineered to your load and dimensions.",
     contactTitle: "Contact & Request a Quote",
     contactDescription:
-      "Contact PT. Honicel Indonesia in Sidoarjo, East Java for samples, datasheets, or custom packaging quotes. WhatsApp 0852 5939 8309, reply within 1 business day.",
+      "Contact PT. Honicel Indonesia in Sidoarjo, East Java for samples, datasheets, or custom packaging quotes. WhatsApp 0813 2551 9345, reply within 1 business day.",
   },
   common: {
     home: "Home",
@@ -122,7 +122,6 @@ export const dictionaryEn: Dictionary = {
     factory: "Factory & Office",
     phone: "Phone & WhatsApp",
     email: "Email",
-    instagram: "Instagram",
     formTitle: "Request a Quote or Sample Kit",
     formSubtitle:
       "Fill in your details — the form will open WhatsApp with your inquiry pre-filled. Our sales engineer responds within 1 business day.",
@@ -159,11 +158,10 @@ export const dictionaryEn: Dictionary = {
       "Please send pricing, datasheet, or sample information. Thank you.",
   },
   footer: {
-    follow: (handle) => `Follow ${handle}`,
     rights: "All Rights Reserved.",
   },
   whatsapp: {
-    aria: "Chat on WhatsApp with PT. Honicel Indonesia (0852 5939 8309)",
+    aria: "Chat on WhatsApp with PT. Honicel Indonesia (0813 2551 9345)",
     title: "Chat with us on WhatsApp",
     label: "Chat with us",
   },

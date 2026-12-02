@@ -1,4 +1,3 @@
-import { InstagramIcon } from "@/components/InstagramIcon";
 import Logo from "@/components/Logo";
 import { SITE } from "@/lib/site";
 import { localizedPath, type Locale } from "@/lib/i18n";
@@ -23,15 +22,6 @@ export default function Footer({ locale, dict }: Props) {
         </div>
 
         <div className="flex flex-col gap-3 text-xs sm:items-end">
-          <a
-            href={SITE.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-slate-navy px-4 py-2 font-medium text-white transition-colors hover:bg-electric-blue"
-          >
-            <InstagramIcon className="h-4 w-4" />
-            <span>{dict.footer.follow(SITE.instagramHandle)}</span>
-          </a>
           <p>
             © {SITE.copyrightYear} {SITE.name}. {dict.footer.rights}
           </p>

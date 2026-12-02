@@ -86,7 +86,6 @@ export type Dictionary = {
     factory: string;
     phone: string;
     email: string;
-    instagram: string;
     formTitle: string;
     formSubtitle: string;
   };
@@ -118,7 +117,6 @@ export type Dictionary = {
     messageClosing: string;
   };
   footer: {
-    follow: (handle: string) => string;
     rights: string;
   };
   whatsapp: {

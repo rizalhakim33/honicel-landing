@@ -416,7 +416,7 @@ const faqs: Content["faqs"] = [
   },
   {
     q: "Di mana lokasi pabrik Honicel Indonesia?",
-    a: "Jalan Raya Panjunan No. 4, Babatan, Sukodono, Sidoarjo, Jawa Timur 61258, Indonesia. Untuk kunjungan pabrik, hubungi WA 0852 5939 8309 lebih dulu.",
+    a: "Jalan Raya Panjunan No. 4, Babatan, Sukodono, Sidoarjo, Jawa Timur 61258, Indonesia. Untuk kunjungan pabrik, hubungi WA 0813 2551 9345 lebih dulu.",
   },
 ];
 

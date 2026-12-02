@@ -4,7 +4,7 @@ export const dictionaryId: Dictionary = {
   meta: {
     title: "PT. Honicel Indonesia — Produsen Paper Honeycomb di Sidoarjo",
     description:
-      "Produsen paper honeycomb di Sidoarjo: inti honeycomb, kemasan, pallet, dan angle board yang ringan, kuat, dan bisa didaur ulang 100%. Teknologi Belanda sejak 1956. WA 0852 5939 8309.",
+      "Produsen paper honeycomb di Sidoarjo: inti honeycomb, kemasan, pallet, dan angle board yang ringan, kuat, dan bisa didaur ulang 100%. Teknologi Belanda sejak 1956. WA 0813 2551 9345.",
     keywords: [
       "paper honeycomb Indonesia",
       "honeycomb core",
@@ -41,7 +41,7 @@ export const dictionaryId: Dictionary = {
       "Paper honeycomb untuk furnitur, konstruksi, logistik, otomotif, serta barang putih dan elektronik — dibuat sesuai beban, ukuran, dan cara pemakaian Anda.",
     contactTitle: "Kontak & Minta Penawaran",
     contactDescription:
-      "Hubungi PT. Honicel Indonesia di Sidoarjo untuk sampel, datasheet, atau penawaran kemasan custom. WhatsApp 0852 5939 8309, dibalas dalam 1 hari kerja.",
+      "Hubungi PT. Honicel Indonesia di Sidoarjo untuk sampel, datasheet, atau penawaran kemasan custom. WhatsApp 0813 2551 9345, dibalas dalam 1 hari kerja.",
   },
   common: {
     home: "Beranda",
@@ -124,7 +124,6 @@ export const dictionaryId: Dictionary = {
     factory: "Pabrik & Kantor",
     phone: "Telepon & WhatsApp",
     email: "Email",
-    instagram: "Instagram",
     formTitle: "Minta Penawaran atau Paket Sampel",
     formSubtitle:
       "Isi data Anda, lalu formulir akan membuka WhatsApp dengan pesan yang sudah terisi. Sales engineer kami membalas dalam 1 hari kerja.",
@@ -159,11 +158,10 @@ export const dictionaryId: Dictionary = {
     messageClosing: "Mohon info harga, datasheet, atau sampelnya. Terima kasih.",
   },
   footer: {
-    follow: (handle) => `Ikuti ${handle}`,
     rights: "Hak cipta dilindungi.",
   },
   whatsapp: {
-    aria: "Chat WhatsApp PT. Honicel Indonesia (0852 5939 8309)",
+    aria: "Chat WhatsApp PT. Honicel Indonesia (0813 2551 9345)",
     title: "Chat dengan kami di WhatsApp",
     label: "Chat dengan kami",
   },

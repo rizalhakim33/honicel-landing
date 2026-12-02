@@ -1,5 +1,4 @@
 import { Mail, MapPin, Phone } from "lucide-react";
-import { InstagramIcon } from "@/components/InstagramIcon";
 import { SITE } from "@/lib/site";
 import { getActiveContent, getActiveDictionary } from "@/lib/server-i18n";
 import ContactForm from "@/components/ContactForm";
@@ -47,20 +46,6 @@ export default async function Contact() {
       body: (
         <a href={`mailto:${SITE.email}`} className="hover:text-electric-blue">
           {SITE.email}
-        </a>
-      ),
-    },
-    {
-      icon: InstagramIcon,
-      title: t.instagram,
-      body: (
-        <a
-          href={SITE.instagram}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-medium text-electric-blue hover:underline"
-        >
-          {SITE.instagramHandle}
         </a>
       ),
     },

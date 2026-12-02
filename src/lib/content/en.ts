@@ -416,7 +416,7 @@ const faqs: Content["faqs"] = [
   },
   {
     q: "Where is the Honicel Indonesia factory located?",
-    a: "Jalan Raya Panjunan No. 4, Babatan, Sukodono, Sidoarjo, East Java 61258, Indonesia. Call or WhatsApp 0852 5939 8309 to arrange a factory visit.",
+    a: "Jalan Raya Panjunan No. 4, Babatan, Sukodono, Sidoarjo, East Java 61258, Indonesia. Call or WhatsApp 0813 2551 9345 to arrange a factory visit.",
   },
 ];
 

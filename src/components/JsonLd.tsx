@@ -26,8 +26,8 @@ export default async function JsonLd() {
         slogan: SITE.tagline,
         foundingDate: SITE.foundingDate,
         email: SITE.email,
-        telephone: `+6285259398309`,
-        sameAs: [SITE.instagram, `${SITE.url}`],
+        telephone: `+6281325519345`,
+        sameAs: [`${SITE.url}`],
         address: {
           "@type": "PostalAddress",
           streetAddress: SITE.address.streetAddress,
@@ -45,7 +45,7 @@ export default async function JsonLd() {
           {
             "@type": "ContactPoint",
             contactType: "sales",
-            telephone: "+62-852-5939-8309",
+            telephone: "+62-813-2551-9345",
             email: SITE.email,
             areaServed: "ID",
             availableLanguage: ["id", "en"],

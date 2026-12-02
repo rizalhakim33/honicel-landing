@@ -47,12 +47,10 @@ export const SITE = {
   localeLang: "en",
   themeColor: "#1677FF",
 
-  phoneDisplay: "0852 5939 8309",
-  phoneHref: "tel:+6285259398309",
-  whatsapp: "https://wa.me/6285259398309",
+  phoneDisplay: "0813 2551 9345",
+  phoneHref: "tel:+6281325519345",
+  whatsapp: "https://wa.me/6281325519345",
   email: "info@honicelindonesia.co.id",
-  instagram: "https://instagram.com/honicel.indonesia",
-  instagramHandle: "@honicel.indonesia",
 
   address: {
     streetAddress: "Jalan Raya Panjunan No. 4, Babatan",
